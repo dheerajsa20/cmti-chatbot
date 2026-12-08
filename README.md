@@ -5,6 +5,8 @@ for the BCS515B Artificial Intelligence project (Phase 1). The assistant, **Neo*
 courses, corporate training, college MoUs, e-learning and contacts. It answers only from CMTI's own knowledge,
 refuses out-of-scope requests and says "I don't have that information" instead of guessing.
 
+**Phase 2** (rule-based, offline, no AI API) is in [`phase2/`](phase2/README.md).
+
 Architecture: **Option B (full stack)** with a FastAPI backend, an HTML/CSS/JavaScript chat widget and SQLite logging.
 No LangChain, LlamaIndex or bot builders: the API calls, memory and prompt assembly are written by hand.
 
