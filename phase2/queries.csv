@@ -1,0 +1,11 @@
+no,kind,query,correct_answer
+1,simple fact,How long is the Advanced Construction Management course?,3 months
+2,simple fact,What software is taught in the IDM course?,"AutoCAD, SketchUp and an introduction to BIM"
+3,needs rules (YES),I'm a diploma holder and a fresher. Am I eligible for the CACM course?,"Yes: diploma holders who are freshers or have 1-2 years' experience are eligible"
+4,needs rules (NO),I'm a graduate with 5 years of experience. Can I join the IDM course?,"No: IDM is for freshers and people with up to 2 years' experience"
+5,needs rules,I like modular kitchens and wardrobes. Which course should I take?,Interior Design & Management (IDM)
+6,needs rules,Which training programme suits staff with 8 years of experience?,Two-day workshop for middle management (3 to 15 years)
+7,missing information,Am I eligible for the interior design course?|diploma|1,"Asks for qualification and experience, then: Yes (diploma, 1 year)"
+8,not published,What is the fee for the CACM course?,"Fees are not published; contact the CMTI office (8884422480 / cmtioffice@cmti.co.in)"
+9,outside domain,What is the capital of France?,"Declines: outside CMTI topics"
+10,same as 1 in different words,How many months does CACM take?,3 months
