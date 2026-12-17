@@ -331,8 +331,16 @@ def _my_options(session):
 
 DESCRIBE = {
     'eligible': lambda f: f'You are eligible for {name(f[2])}.',
+    'qualification_ok': lambda f: f'Your qualification is accepted for {name(f[2])}.',
+    'experience_ok': lambda f: f'Your experience is within the limit for {name(f[2])}.',
+    'matches_interest': lambda f: f'{name(f[2])} covers your area of interest.',
     'recommended_course': lambda f: f'{name(f[2])} suits your interest.',
+    'suitable_course': lambda f: f'{name(f[2])} suits your interest AND you are eligible: a good fit.',
+    'can_study_online': lambda f: f'You can study {name(f[2])} online.',
+    'will_learn': lambda f: f'On that course you would learn {name(f[2])}.',
     'recommended_programme': lambda f: f'Recommended staff programme: {name(f[2])}.',
+    'fresher': lambda f: 'Your staff count as freshers.',
+    'in_experience_band': lambda f: f'Your staff fall in the experience band of the {name(f[2])}.',
 }
 
 
@@ -345,8 +353,12 @@ def _why(session):
     if not e:
         return 'Ask me a question first, then ask "why?" and I will show the rules and facts I used.'
     if e['kind'] == 'forward':
-        return ('Forward chaining, starting from what you told me:\n```\n'
-                + explain.forward_trace(e['trace'], e['given']) + '\n```')
+        mine = [st for st in e['trace'] if 'user' in st['fact'] or 'staff' in st['fact']]
+        others = len(e['trace']) - len(mine)
+        return ('Forward chaining, starting from what you told me (steps about you):\n```\n'
+                + explain.forward_trace(mine, e['given']) + '\n```'
+                + (f'\n({others} other facts about CMTI were also derived, e.g. which information is unpublished.)'
+                   if others else ''))
     parts = []
     for goal, results in zip(e['goals'], e['results']):
         if results:
