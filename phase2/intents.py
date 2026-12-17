@@ -99,13 +99,14 @@ EXAMPLES = {
 }
 
 # Regular expressions that decide the intent before TF-IDF (checked in order).
-# The first five match whole short messages; the last catches eligibility questions in any wording.
+# The first five match whole short messages; the last two catch options/eligibility questions in any wording.
 PATTERNS = [
     ('why', re.compile(r"^\s*(why|how come|explain|prove it|how do you know)\b.{0,30}\??\s*$", re.I)),
     ('greeting', re.compile(r"^\s*(hi+|hello|hey|namaste|good (morning|afternoon|evening))\b[\s!.]*$", re.I)),
     ('thanks', re.compile(r"^\s*(thanks|thank you|thx|ty)\b.{0,20}$", re.I)),
     ('goodbye', re.compile(r"^\s*(bye|goodbye|see you|exit|quit)\b[\s!.]*$", re.I)),
     ('reset', re.compile(r"^\s*(reset|start over|new chat)\s*$", re.I)),
+    ('my_options', re.compile(r"\b(my options|options (do i have|for me)|what (all )?can i do)\b", re.I)),
     ('eligibility', re.compile(r"\b(eligib\w*|criteria|am i qualified|can (i|a|an|someone|we)\b.{0,40}\b(join|apply|enrol\w*|admission))\b", re.I)),
 ]
 

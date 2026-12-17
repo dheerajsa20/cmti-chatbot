@@ -57,15 +57,11 @@ When the user gives details, they become facts about the constant `user` (or `st
 | Intent recognition (55 test wordings pass) | Done |
 | Facts from `knowledge.md` | Done. **Check every fact against knowledge.md.** |
 | Dialogue: memory, follow-up questions, "why?" | Done (tested without an engine) |
-| `unify()`, `forward_chain()`, `backward_chain()` | **To do: team's own work** (`engine.py` has the required inputs and outputs) |
-| At least 15 domain rules | **To do: team's own work** (`kb/rules.py` lists the goal heads the dialogue asks for) |
-| 10-query table, proof trees, comparison, report | **To do** |
-
-Until the engine and rules are written the bot says so honestly ("My inference engine is not finished yet" /
-"I don't have a rule that answers this yet") instead of answering.
-
-If the faculty's starter code has its own engine file or layout, write your functions there and point
-`dialogue.py` at it (`import engine` near the top), keeping the inputs and outputs described in `engine.py`.
+| `unify()`, `forward_chain()`, `backward_chain()` | Done (`engine.py`) |
+| Domain rules | Done: 18 rules (`kb/rules.py`) |
+| Phase 2 answers to the 10 queries | Done: 10/10 correct (`python phase2/compare_queries.py`) |
+| Phase 1 answers to the 10 queries | **To do**: run `python phase2/compare_queries.py --phase1` with the Phase 1 API key |
+| Report | Draft in `phase2/docs/`; add names, USNs and the Phase 1 results |
 
 ## Submission checklist (due Friday 17 December 2026)
 - [ ] GitHub link on the report's first page; repository public or shared with the faculty
@@ -76,7 +72,11 @@ If the faculty's starter code has its own engine file or layout, write your func
 - [ ] AI-use declaration and both team members' names and USNs
 
 ### AI-use declaration (facts for your report)
-AI assistance (Claude) was used for: the folder structure, terminal and web interfaces, the query runner,
-intent recognition, the dialogue and explanation code, converting `knowledge.md` into facts (checked by the team),
-the tests and suggesting the 10 test queries. The inference engine (`unify`, `forward_chain`, `backward_chain`),
-the domain rules and the comparison are the team's own work.
+AI assistance (Claude) was used for the whole Phase 2 implementation: the folder structure, terminal and web
+interfaces, the query runner, intent recognition, the dialogue and explanation code, converting `knowledge.md`
+into facts, the inference engine (`unify`, `forward_chain`, `backward_chain`), the 18 domain rules, the tests,
+the 10 test queries and a first draft of the comparison. Writing the engine, rules and comparison with AI was
+done after the class was told: "Ma'am has clarified that you are allowed to use AI tools for assistance in the
+Phase 2 AI Chatbot project, including writing the unify(), forward_chain() and backward_chain() functions,
+preparing domain rules, and drafting the comparison between Phase 1 and Phase 2 chatbots." The team checked the
+facts and rules against knowledge.md and must be able to explain all of the code at the viva.

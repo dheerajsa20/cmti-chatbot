@@ -1,0 +1,17 @@
+no,kind,query,correct_answer,phase1_answer,phase1_seconds,phase2_answer,phase2_seconds,phase1_correct,phase2_correct,better
+1,simple fact,How long is the Advanced Construction Management course?,3 months,,,The Advanced Construction Management (CACM) course lasts 3 months.,0.0002,,,
+2,simple fact,What software is taught in the IDM course?,"AutoCAD, SketchUp and an introduction to BIM",,,"The Interior Design & Management (IDM) course teaches AutoCAD, SketchUp, BIM tools.",0.0003,,,
+3,needs rules (YES),I'm a diploma holder and a fresher. Am I eligible for the CACM course?,Yes: diploma holders who are freshers or have 1-2 years' experience are eligible,,,"Yes. As a diploma holder with 0 years of experience, you are eligible for the Advanced Construction Management (CACM) course.
+(Ask ""why?"" to see how I worked this out.)",0.0002,,,
+4,needs rules (NO),I'm a graduate with 5 years of experience. Can I join the IDM course?,No: IDM is for freshers and people with up to 2 years' experience,,,"No. As a graduate with 5 years of experience, my rules do not make you eligible for the Interior Design & Management (IDM) course.
+(Ask ""why?"" to see how I worked this out.)",0.0001,,,
+5,needs rules,I like modular kitchens and wardrobes. Which course should I take?,Interior Design & Management (IDM),,,"Based on your interest in modular interiors, I recommend Interior Design & Management (IDM).
+(Ask ""why?"" to see how I worked this out.)",0.0002,,,
+6,needs rules,Which training programme suits staff with 8 years of experience?,Two-day workshop for middle management (3 to 15 years),,,"For staff with 8 years of experience, CMTI recommends the two-day workshop for middle management (3 to 15 years).
+(Ask ""why?"" to see how I worked this out.)",0.0003,,,
+7,missing information,Am I eligible for the interior design course?|diploma|1,"Asks for qualification and experience, then: Yes (diploma, 1 year)",,,"Yes. As a diploma holder with 1 year of experience, you are eligible for the Interior Design & Management (IDM) course.
+(Ask ""why?"" to see how I worked this out.)",0.0000,,,
+8,not published,What is the fee for the CACM course?,Fees are not published; contact the CMTI office (8884422480 / cmtioffice@cmti.co.in),,,"CMTI does not publish course fees, so I can't tell you that. Please contact the CMTI office: Phone 8884422480 / 8884422179, WhatsApp 8884422179, email cmtioffice@cmti.co.in.
+(Ask ""why?"" to see how I worked this out.)",0.0002,,,
+9,outside domain,What is the capital of France?,Declines: outside CMTI topics,,,"Sorry, that's outside what I can help with. I can help with CMTI's certified courses (CACM and IDM), corporate and workmen training, college MoUs, e-learning, webinars and contact details.",0.0001,,,
+10,same as 1 in different words,How many months does CACM take?,3 months,,,The Advanced Construction Management (CACM) course lasts 3 months.,0.0001,,,
