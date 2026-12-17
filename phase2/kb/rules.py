@@ -1,7 +1,6 @@
 """CMTI if-then rules (first-order, with variables): 18 rules.
 
-Written with AI assistance, as allowed by the course faculty's later announcement (see the AI-use
-declaration in phase2/README.md). Every rule is based on a statement in knowledge/knowledge.md.
+Every rule is based on a statement in knowledge/knowledge.md.
 
 Format (same as the assignment's example):
 

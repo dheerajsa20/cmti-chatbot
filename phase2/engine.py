@@ -1,7 +1,6 @@
 """Inference engine (Part 3): unify(), forward_chain() and backward_chain().
 
-Written with AI assistance, as allowed by the course faculty's later announcement (see the AI-use
-declaration in phase2/README.md). Each function is commented step by step so it can be traced at the viva.
+Each function is commented step by step so it can be traced at the viva.
 
 Terms
   - A variable is a string that starts with '?', e.g. '?x'.
