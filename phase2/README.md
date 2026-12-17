@@ -61,7 +61,7 @@ When the user gives details, they become facts about the constant `user` (or `st
 | Domain rules | Done: 18 rules (`kb/rules.py`) |
 | Phase 2 answers to the 10 queries | Done: 10/10 correct (`python phase2/compare_queries.py`) |
 | Phase 1 answers to the 10 queries | **To do**: run `python phase2/compare_queries.py --phase1` with the Phase 1 API key |
-| Report | Draft in `phase2/docs/`; add names, USNs and the Phase 1 results |
+| Report | **To do** (team) |
 
 ## Submission checklist (due Friday 17 December 2026)
 - [ ] GitHub link on the report's first page; repository public or shared with the faculty
